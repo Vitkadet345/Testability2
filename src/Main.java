@@ -3,12 +3,10 @@ public class Main {
         BmiService service = new BmiService();
 
         int bmi = service.calculate(98, 1.87);
-        System.out.println("Индекс массы тела: " +bmi);
+        System.out.println("Индекс массы тела: " + bmi);
 
         System.out.println();
-        System.out.println("Индекс массы тела 1:" + service.calculate(74, 1.8));
-
-
+        System.out.println("Индекс массы тела 1: " + service.calculate(74, 1.8));
 
 
     }
